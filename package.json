@@ -1,0 +1,16 @@
+{
+    "name": "bruno-portfolio",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Landing page de portfólio preparada para GitHub Pages.",
+    "scripts": {
+        "build:css": "lessc styles/main.less css/main.css --clean-css",
+        "watch:css": "less-watch-compiler styles css main.less",
+        "start": "npx serve ."
+    },
+    "devDependencies": {
+        "less": "4.2.2",
+        "less-plugin-clean-css": "1.6.0",
+        "less-watch-compiler": "1.16.3"
+    }
+}
